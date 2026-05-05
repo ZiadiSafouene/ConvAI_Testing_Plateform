@@ -4,4 +4,3 @@
 __pycache__/
 *.pyc
 ROADMAP.md
-governance_agent.py
